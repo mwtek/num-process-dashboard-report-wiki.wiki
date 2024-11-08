@@ -1,4 +1,4 @@
-# MII Process Report 
+# MII Process Dashboard Report 
 
 ## v1.1.x.x (DSF v1.x)
 
@@ -16,5 +16,5 @@ test
 - [Process Preparation & Start](Process-Report-Start-v1.0.x.x)
 
 
-# MII Process Report: Archive
+# MII Process Dashboard Report: Archive
 - Older process descriptions as well as deployment and configuration guides can be found in the [wiki archive](archive/Archive).
