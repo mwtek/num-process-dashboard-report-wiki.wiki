@@ -1,4 +1,4 @@
-This report process can be used to send a weekly report about the CDS implementation progress of the MII core data-set (CDS) from a Data Integration Center (DIC) to a Health Research Platform (HRP). The infrastructure and communincation messages on which the process is based can be seen in the following figure. The organizations use the [Data Sharing Framework (DSF)](https://dsf.dev) for deployment and execution of the process.
+Th dashboard report process can be used to send a daily report containing a data delivery from a Data Integration Center (DIC) to the Health Research Platform (HRP) publishing the NUM-Dashboard. The infrastructure and communincation messages on which the process is based can be seen in the following figure. The organizations use the [Data Sharing Framework (DSF)](https://dsf.dev) for deployment and execution of the process.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/dashboardreport-v1.0.x.x-dark.svg">
@@ -6,14 +6,14 @@ This report process can be used to send a weekly report about the CDS implementa
   <img alt="Dashboard Report: Process Figure" src="figures/dashboardreport-v1.0.x.x-light.svg">
 </picture>
 
-In the following descriptions is important to differentiate between the *DSF FHIR server* and the *CDS FHIR store*. The DSF FHIR server contains all FHIR resources of the DSF needed for process flow and the CDS FHIR store (shown as database symbol in the process figure) contains the FHIR resources (i.e. the actual data) on which the report is based. These are two different FHIR servers.
+In the following descriptions is important to differentiate between the *DSF FHIR server* and the *DIC FHIR store*. The DSF FHIR server contains all FHIR resources of the DSF needed for process flow and the DIC FHIR store (shown as database symbol in the process figure) contains the FHIR resources (i.e. the actual data). The DIC FHIR store is connected to the Dashboard-Data-Processor (DDP) which is installed at the DIC and being scheduled generates a data delivery file. Within the report the currently generated data delivery file is packaged and send to the HRP operating the NUM-Dashboard which processes the received data delivery file.
 
 The report process in `v1.0.x.x` is composed of 3 different subprocesses:
 
 
 ## Report: Autostart Process
 
-The report **autostart process** can be used by a DIC to automatically trigger the creation and sending of a CDS implementation progress report to a HRP on a recurring basis. The report **autostart process** is optional and can be switched on and off. It consists of the following tasks:
+The report **autostart process** can be used by a DIC to automatically trigger the creation and sending of a data delivery produced by the Dashboard-Data-Processor (DDP) to a HRP on a recurring basis. The report **autostart process** is optional and can be switched on and off. It consists of the following tasks:
 
 - Select an optional first execution time (e.g. at 04:00 a.m.).
 - Start the send process once a week (e.g. every 7 days). The first execution of the send process takes place immediatly after starting the autostart process if no first exection time is set.
@@ -21,12 +21,10 @@ The report **autostart process** can be used by a DIC to automatically trigger t
 
 ## Report: Send Process
 
-The report **send process** is used at a DIC to create and send a CDS implementation progress report to a HRP. This subprocess performs the following steps:
+The report **send process** is used at a DIC to create and send a DDP data delivery report to a HRP. This subprocess performs the following steps:
 
 - Select a HRP target based on process input, environment variable or allow-list search (precedence in this order)
-- Download the search Bundle, on which the report should be based on, from the HRP.
-- Validate the search Bundle based on allowed search parameters and HTTP methods.
-- Create the report by executing the search Bundle against the local CDS FHIR store.
+- Create the report by scheduling the installed DDP connected to the local RD FHIR store.
 - Provide the report on the local DSF FHIR server for the HRP.
 - Receive and store a receipt whether the HRP was able to successful or erroneous download the report from the local DSF FHIR server.
 - If configured: Notification of the DIC via e-mail about the receipt and the corresponding link for access of the provided report. An error message is sent if errors occur.
