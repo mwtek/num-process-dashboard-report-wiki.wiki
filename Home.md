@@ -2,10 +2,10 @@
 
 ## v1.0.x.x (DSF v1.x)
 
-- [Process Description](Process-Report-Description-v1.0.x.x)
-- [Process Deployment](Process-Report-Deployment-v1.0.x.x)
-- [Process Configuration](Process-Report-Configuration-v1.0.x.x)
-- [Process Preparation & Start](Process-Report-Start-v1.0.x.x)
+- [Process Description](Dashboard-Report-Description-v1.0.x.x)
+- [Process Deployment](Dashboard-Report-Deployment-v1.0.x.x)
+- [Process Configuration](Dashboard-Report-Configuration-v1.0.x.x)
+- [Process Preparation & Start](Dashboard-Report-Start-v1.0.x.x)
 
 
 # MII Process Dashboard Report: Archive
