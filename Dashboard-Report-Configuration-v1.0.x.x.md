@@ -4,6 +4,22 @@ The report process can be configured using the following mandatory and optional 
 
 To receive eMail notifications, configure the [e-mail environment variables](https://dsf.dev/stable/maintain/bpe/configuration.html) described as part of the DSF BPE deployment starting with `DEV_DSF_BPE_MAIL_...`.
 
+## DIC Mandatory Dashboard Report
+### DE_NETZWERK_UNIVERSITAETSMEDIZIN_DASHBOARD_REPORT_DDP_DIC_HRP_IDENTIFIER
+- **Property:** de.netzwerk.universitätsmedizin.dashboard.report.ddp.dic.hrp.identifier
+- **Required:** Yes
+- **Processes:** medizininformatik-initiativede_reportSend
+- **Description:** 
+- **Example:** ``
+### DE_NETZWERK_UNIVERSITAETSMEDIZIN_DASHBOARD_REPORT_DDP_APPROVAL
+### DE_NETZWERK_UNIVERSITAETSMEDIZIN_DASHBOARD_REPORT_DDP_TIMEOUT
+### DE_NETZWERK_UNIVERSITAETSMEDIZIN_DASHBOARD_REPORT_DDP_URL
+### DE_NETZWERK_UNIVERSITAETSMEDIZIN_DASHBOARD_REPORT_DDP_USER
+### DE_NETZWERK_UNIVERSITAETSMEDIZIN_DASHBOARD_REPORT_DDP_PASSWORD
+### DE_NETZWERK_UNIVERSITAETSMEDIZIN_DASHBOARD_REPORT_BACKEND_URL
+### DE_NETZWERK_UNIVERSITAETSMEDIZIN_DASHBOARD_REPORT_BACKEND_USER
+### DE_NETZWERK_UNIVERSITAETSMEDIZIN_DASHBOARD_REPORT_BACKEND_PASSWORD
+
 
 ## DIC Mandatory
 
