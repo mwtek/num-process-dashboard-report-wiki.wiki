@@ -1,4 +1,4 @@
-Th dashboard report process can be used to send a daily report containing a data delivery from a Data Integration Center (DIC) to the Health Research Platform (HRP) publishing the NUM-Dashboard. The infrastructure and communincation messages on which the process is based can be seen in the following figure. The organizations use the [Data Sharing Framework (DSF)](https://dsf.dev) for deployment and execution of the process.
+The dashboard report process can be used to send a daily report containing a data delivery from a Data Integration Center (DIC) to the Health Research Platform (HRP) publishing the NUM-Dashboard. The infrastructure and communincation messages on which the process is based can be seen in the following figure. The organizations use the [Data Sharing Framework (DSF)](https://dsf.dev) for deployment and execution of the process.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/dashboardreport-v1.0.x.x-dark.svg">
