@@ -6,7 +6,7 @@ The dashboard reporting process can be used by data integration centers (DIC) to
   <img alt="Dashboard Report: Process Figure" src="figures/dashboardreport-v1.0.x.x-light.svg">
 </picture>
 
-In the following descriptions, it is important to distinguish between the *DSF FHIR server* and the *DIC FHIR store*. The DSF FHIR server contains all the FHIR resources of the DSF required for the process flow and the DIC FHIR store (represented as a database symbol in the process mapping) contains the FHIR resources (i.e. the actual data). 
+In the following descriptions, it is important to distinguish between the *DSF FHIR server* and the *DIC FHIR store*. The DSF FHIR server contains all the FHIR resources of the DSF required for the process flow and the DIC FHIR store contains the FHIR resources (i.e. the actual data). 
 
 To operate the Dashboard Report process plugin (DRPP) described here, the Dashboard Data Processor (DDP) must be installed on the DIC as a separate component of the DIC infrastructure. The DDP is connected to the DIC FHIR store and extracts aggregated data in accordance with the NUM Dashboard Data Set description.
 
