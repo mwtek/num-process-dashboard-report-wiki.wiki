@@ -53,22 +53,7 @@ To receive eMail notifications, configure the [e-mail environment variables](htt
 - **Required:** Yes
 - **Processes:** medizininformatik-initiativede_reportSend
 - **Description:** NUM-Dashboard-Rest-Endpoint
-- **Example:** `https://numdashboard-dev.ukbonn.de/backend/<shortform-of-klinik>/put`
-
-### DE_NETZWERK_UNIVERSITAETSMEDIZIN_DASHBOARD_REPORT_BACKEND_USER
-- **Property:** de.netzwerk.universitaetsmedizin.dashboard.report.backend.user
-- **Required:** Yes
-- **Processes:** medizininformatik-initiativede_reportSend
-- **Description:** Username for authentication at NUM-Dashboard-Rest-Endpoint
-- **Example:** `user`
-
-### DE_NETZWERK_UNIVERSITAETSMEDIZIN_DASHBOARD_REPORT_BACKEND_PASSWORD
-- **Property:** de.netzwerk.universitaetsmedizin.dashboard.report.backend.password
-- **Required:** Yes
-- **Processes:** medizininformatik-initiativede_reportSend
-- **Description:** Password for authentication at NUM-Dashboard-Rest-Endpoint
-- **Example:** `pwd`
-
+- **Example:** `https://numdashboard-dev.ukbonn.de`
 
 ## DIC Mandatory
 
