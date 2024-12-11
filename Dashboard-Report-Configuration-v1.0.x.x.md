@@ -49,4 +49,4 @@ The report process can be configured using the following mandatory environment v
 - **Required:** Yes
 - **Processes:** medizininformatik-initiativede_reportSend
 - **Description:** NUM-Dashboard-Rest-Endpoint
-- **Example:** `https://numdashboard-dev.ukbonn.de`
+- **Example:** `https://numdashboard.ukbonn.de`
