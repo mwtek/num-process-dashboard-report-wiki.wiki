@@ -17,10 +17,10 @@ The report process in `v1.0.x.x` is composed of 3 different subprocesses:
 
 ## DIC Autostart Process
 
-The **DIC Autostart Process** can be used by a DIC to automatically trigger the creation and sending of a data delivery produced by the Dashboard-Data-Processor (DDP) to a HRP on a recurring basis. The report **autostart process** is optional and can be switched on and off. It consists of the following tasks:
+The **DIC Autostart Process** can be used by a DIC to automatically trigger the creation and sending of a data delivery produced by the Dashboard-Data-Processor (DDP) to a HRP on a recurring basis. The DIC Autostart Process can be switched on and off. It consists of the following tasks:
 
-- Select an optional first execution time (e.g. at 04:00 a.m.).
-- Start the send process once a week (e.g. every 7 days). The first execution of the send process takes place immediately after starting the autostart process if no first execution time is set.
+- Select an optional first execution time (e.g. at 04:00 a.m.), where the first execution of the send process takes place immediately if no first execution time is set.
+- Start the send process again in regular time intervalls as defined by an environment variable (e.g. once within 24 hours).
 
 
 ## DIC Send Process
