@@ -11,7 +11,7 @@ The infrastructure and communication messages on which the process is based can 
 
 To operate the Dashboard Report Process Plugin (DRPP) described here, the Dashboard Data Processor (DDP) must be installed on the DIC as a separate component of the DIC infrastructure. The DDP is connected to the DIC FHIR store and extracts aggregated data in accordance with the NUM Dashboard Data Set description.
 
-The DRPP launches the "DIC Send Process" according to a definable schedule, see "DIC Autostart Process". The first step in the "DIC Send Process" is to retrieve aggregated data from the DDP (as a JSON data file) and store it as a report on the local DSF-FHIR. Within an optional user task, the specified site user is requested by email to view and approve the generated JSON file. The send process terminates if no approval is granted. Otherwise, the "HRP Dashboard Receive Process" is triggered at the HRP site, which extracts the aggregated data from the report and transfers it to the NUM Dashboard. The process of the sending site is informed whether the integration of the data into the NUM dashboard was successful. Responsible users at the location are informed by email about the success or termination of the respective sending process.
+The DRPP launches the "DIC Send Process" according to a definable schedule, see "DIC Autostart Process". The first step in the "DIC Send Process" is to retrieve aggregated data from the DDP (as a JSON data file) and store it as a report on the local DSF-FHIR server. Within an optional user task, the specified site user is requested by email to view and approve the generated JSON file. The send process terminates if no approval is granted within a defined time range. Otherwise, the "HRP Dashboard Receive Process" is triggered at the HRP site, which extracts the aggregated data from the report and transfers it to the NUM Dashboard. The process of the sending site is informed whether the integration of the data into the NUM dashboard was successful. Responsible users at the location are informed by email about the success or termination of the respective sending process.
 
 The report process in `v1.0.x.x` is composed of 3 different subprocesses:
 
@@ -21,7 +21,7 @@ The report process in `v1.0.x.x` is composed of 3 different subprocesses:
 The report **autostart process** can be used by a DIC to automatically trigger the creation and sending of a data delivery produced by the Dashboard-Data-Processor (DDP) to a HRP on a recurring basis. The report **autostart process** is optional and can be switched on and off. It consists of the following tasks:
 
 - Select an optional first execution time (e.g. at 04:00 a.m.).
-- Start the send process once a week (e.g. every 7 days). The first execution of the send process takes place immediatly after starting the autostart process if no first exection time is set.
+- Start the send process once a week (e.g. every 7 days). The first execution of the send process takes place immediately after starting the autostart process if no first execution time is set.
 
 
 ## Report: Send Process
@@ -42,4 +42,3 @@ The report **receive process** is used at a HRP to download and store a CDS impl
 - Store the report on the local DSF FHIR server.
 - If configured: Notification of the HRP via e-mail about retrieval and storage of the report and the corresponding link for access. An error message is sent if errors occur.
 - Send a receipt whether the HRP was able to successfully or erroneous download the report from the DIC DSF FHIR server.
-
