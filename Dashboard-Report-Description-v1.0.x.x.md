@@ -1,4 +1,7 @@
-The dashboard reporting process can be used by data integration centers (DIC) to automatically generate and deliver aggregated data to the NUM Dashboard acting as the Health Research Platform (HRP) at regular intervals. The data deliveries (JSON data files) are generated using the instance of the dashboard data processor (DDP) installed at the respective location. The infrastructure and communication messages on which the process is based can be seen in the following figure. The organizations use the [Data Sharing Framework (DSF)](https://dsf.dev) for deployment and execution of the process.
+The dashboard reporting process can be used by data integration centers (DIC) to automatically generate aggregated data in a self-defined regular time sequence using the [Dashboard Data Processor](https://github.com/mwtek/dashboarddataprocessor) (DDP) installed at the site and to transfer the generated data file (JSON) via the data sharing framework (DSF) to the connected health research platform (HRP), which in turn enters the data into the central NUM dashboard. 
+
+Translated with DeepL.com (free version) 
+The infrastructure and communication messages on which the process is based can be seen in the following figure. The organizations use the [Data Sharing Framework (DSF)](https://dsf.dev) for deployment and execution of the process.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/dashboardreport-v1.0.x.x-dark.svg">
