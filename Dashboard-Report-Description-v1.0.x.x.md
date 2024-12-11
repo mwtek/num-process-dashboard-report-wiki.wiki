@@ -8,7 +8,7 @@ The infrastructure and communication messages on which the process is based can 
   <img alt="Dashboard Report: Process Figure" src="figures/dashboardreport-v1.0.x.x-light.svg">
 </picture>
 
-To operate the Dashboard Report Process Plugin (DRPP) described here, the Dashboard Data Processor (DDP) must be installed on the DIC as a separate component of the DIC infrastructure. The DDP is connected to the DIC FHIR store and extracts aggregated data in accordance with the NUM Dashboard Data Set description.
+To operate the dashboard report process plugin the Dashboard Data Processor (DDP) must be installed on the DIC as a separate component of the DIC infrastructure. The DDP is connected to the DIC FHIR store and extracts aggregated data in accordance with the NUM Dashboard Data Set description.
 
 The DRPP launches the **DIC Send Process** according to a definable schedule, see **DIC Autostart Process**. The first step in the DIC Send Process is to retrieve aggregated data from the DDP (as a JSON data file) and store it as a report on the local DSF-FHIR server. Within an optional user task, the DIC is requested by email to view and approve the generated JSON file. The send process terminates if no approval is granted within a defined time range. Otherwise, the **HRP Dashboard Receive Process** is triggered at the HRP site, which extracts the aggregated data from the report and transfers it to the NUM Dashboard. The process of the sending site is informed whether the integration of the data into the NUM dashboard was successful. Responsible users at the location are informed by email about the success or termination of the respective sending process.
 
