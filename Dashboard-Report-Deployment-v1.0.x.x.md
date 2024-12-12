@@ -41,9 +41,9 @@ Deploying the **Dashboard Report** process plugin involves copying the process j
 
 ## Configuration 
 
-- The configuration of the report process is described [here](Process-Report-Configuration-v1.1.x.x).
+- The configuration of the report process is described [here](Dashboard-Report-Configuration-v1.1.x.x).
 
 
 ## Preparations & Starting the Dashboard Report Autostart/Send Process
 
-- How to start/stop the Dashboard Report autostart process and to start the report send process at a DIC is described [here](Process-Report-Start-v1.1.x.x).
+- How to start/stop the Dashboard Report autostart process and to start the report send process at a DIC is described [here](Dashboard-Report-Start-v1.1.x.x).
