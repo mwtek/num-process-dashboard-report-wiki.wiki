@@ -21,7 +21,7 @@ The **Dashboard Report** process has to be configured using the following mandat
 - **Required:** Yes
 - **Processes:** medizininformatik-initiativede_reportSend
 - **Description:** Timeout for DDP-Process, if generating data takes to long the send-process will end
-- **Example:** `PT4H`
+- **Example:** `PT4H` timer duration is 4 hours, see [Timer Duration](https://docs.camunda.org/manual/7.22/reference/bpmn20/events/timer-events/#time-duration)
 
 ### DE_NETZWERK_UNIVERSITAETSMEDIZIN_DASHBOARD_REPORT_DDP_URL
 - **Property:** de.netzwerk.universitaetsmedizin.dashboard.report.ddp.url
