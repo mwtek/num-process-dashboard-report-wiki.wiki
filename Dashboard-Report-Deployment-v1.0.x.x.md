@@ -1,4 +1,4 @@
-Deploying the report process plugin to the DSF involves copying the process jar-file and configuring environment variables for the business process engine (BPE). Information of fixed issues and new features see [Release Notes v1.1.0.0](https://github.com/medizininformatik-initiative/mii-process-report/releases/tag/v1.1.0.0).
+Deploying the **Dashboard Report** process plugin involves copying the process jar-file and configuring environment variables for the business process engine (BPE). Information of fixed issues and new features see [Release Notes v1.1.0.0](https://github.com/medizininformatik-initiative/dsf-plugin-numdashboard/releases/tag/v1.1.0.0).
 
 
 ## Prerequisites
@@ -8,17 +8,17 @@ Deploying the report process plugin to the DSF involves copying the process jar-
 
 ## Deployment
 
-- Add the [mii-process-report-1.1.0.0.jar](https://github.com/medizininformatik-initiative/mii-process-report/releases/download/v1.1.0.0/mii-process-report-1.1.0.0.jar) to the DSF BPE folder `/opt/bpe/process`:
+- Add the [num-process-dashboard-report-1.1.0.0.jar](https://github.com/medizininformatik-initiative/dsf-plugin-numdashboard/releases/download/v1.1.0.0/num-process-dashboard-report-1.1.0.0.jar) to the DSF BPE folder `/opt/bpe/process`:
 
   ```
-   wget https://github.com/medizininformatik-initiative/mii-process-report/releases/download/v1.1.0.0/mii-process-report-1.1.0.0.jar
+   wget https://github.com/medizininformatik-initiative/dsf-plugin-numdashboard/releases/download/v1.1.0.0/num-process-dashboard-report-1.1.0.0.jar
   ```
 
 - Make sure the process is readable by the bpe user or group, for example by executing:  
  
     ```
-    sudo chmod 440 mii-process-report-1.1.0.0.jar
-    sudo chown root:bpe mii-process-report-1.1.0.0.jar
+    sudo chmod 440 num-process-dashboard-report-1.1.0.0.jar
+    sudo chown root:bpe num-process-dashboard-report-1.1.0.0.jar
     ```
     
 - Modify the process exclude config in `/opt/bpe/docker-compose.yml`
@@ -44,6 +44,6 @@ Deploying the report process plugin to the DSF involves copying the process jar-
 - The configuration of the report process is described [here](Process-Report-Configuration-v1.1.x.x).
 
 
-## Preparations & Starting the Report Autostart/Send Process
+## Preparations & Starting the Dashboard Report Autostart/Send Process
 
-- How to prepare the HRP DSF FHIR server as well as how to start/stop the report autostart process and to start the report send process at a DIC is described [here](Process-Report-Start-v1.1.x.x).
+- How to start/stop the Dashboard Report autostart process and to start the report send process at a DIC is described [here](Process-Report-Start-v1.1.x.x).
