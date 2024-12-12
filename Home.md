@@ -1,6 +1,6 @@
 # **Dashboard Report** DSF plugin
  
-The **Dashboard Report** DSF plugin process, see description for details, can be used by data integration centers (DIC) to automatically generate aggregated data and transfer that to the central [NUM Dashboard](https://numdashboard.ukbonn.de).
+The **Dashboard Report** DSF plugin process, see [description](Dashboard-Report-Description-v1.0.x.x) for details, can be used by data integration centers (DIC) to automatically generate aggregated data and transfer that to the central [NUM Dashboard](https://numdashboard.ukbonn.de).
 
 ## v1.0.x.x (DSF v1.x)
 
