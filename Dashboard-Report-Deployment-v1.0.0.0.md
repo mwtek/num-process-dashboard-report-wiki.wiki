@@ -1,4 +1,4 @@
-Deploying the **Dashboard Report** process plugin involves copying the process jar-file and configuring environment variables for the business process engine (BPE). Information of fixed issues and new features see [Release Notes v1.1.0.0](https://github.com/medizininformatik-initiative/dsf-plugin-numdashboard/releases/tag/v1.0.0.0).
+Deploying the **Dashboard Report** process plugin involves copying the process jar-file and configuring environment variables for the business process engine (BPE). Information of fixed issues and new features see [Release Notes v1.0.0.0](https://github.com/medizininformatik-initiative/dsf-plugin-numdashboard/releases/tag/v1.0.0.0).
 
 
 ## Prerequisites
@@ -11,7 +11,7 @@ Deploying the **Dashboard Report** process plugin involves copying the process j
 - Add the [num-process-dashboard-report-1.0.0.0.jar](https://github.com/medizininformatik-initiative/dsf-plugin-numdashboard/releases/download/v1.0.0.0/num-process-dashboard-report-1.0.0.0.jar) to the DSF BPE folder `/opt/bpe/process`:
 
   ```
-   wget https://github.com/medizininformatik-initiative/dsf-plugin-numdashboard/releases/download/v1.1.0.0/num-process-dashboard-report-1.0.0.0.jar
+   wget https://github.com/medizininformatik-initiative/dsf-plugin-numdashboard/releases/download/v1.0.0.0/num-process-dashboard-report-1.0.0.0.jar
   ```
 
 - Make sure the process is readable by the bpe user or group, for example by executing:  
