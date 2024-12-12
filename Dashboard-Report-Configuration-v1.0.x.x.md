@@ -2,13 +2,6 @@ The **Dashboard Report** process has to be configured using the following mandat
 
 ## DIC Mandatory Dashboard Report
 
-### DE_NETZWERK_UNIVERSITAETSMEDIZIN_DASHBOARD_REPORT_DDP_DIC_HRP_IDENTIFIER
-- **Property:** de.netzwerk.universitätsmedizin.dashboard.report.ddp.dic.hrp.identifier
-- **Required:** Yes
-- **Processes:** netzwerk-universitaetsmedizinde_reportSend
-- **Description:** Target-Identifier where to send report
-- **Fixed value:** `ukbonn.de`
-
 ### DE_NETZWERK_UNIVERSITAETSMEDIZIN_DASHBOARD_REPORT_DDP_APPROVAL
 - **Property:** de.netzwerk.universitaetsmedizin.dashboard.report.ddp.approval
 - **Required:** Yes
