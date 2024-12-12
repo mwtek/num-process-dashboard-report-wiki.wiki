@@ -42,4 +42,5 @@ The **Dashboard Report** process has to be configured using the following mandat
 - **Required:** Yes
 - **Processes:** netzwerk-universitaetsmedizinde_reportSend
 - **Description:** NUM-Dashboard-Rest-Endpoint
-- **Fixed Value:** `https://numdashboard.ukbonn.de`
+- **Example productive:** `https://numdashboard.ukbonn.de`
+- **Example development:** `https://numdashboard-dev.ukbonn.de`
