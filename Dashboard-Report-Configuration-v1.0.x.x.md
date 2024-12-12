@@ -1,4 +1,4 @@
-The report process can be configured using the following mandatory environment variables depending on the organization's role. Add the necessary environment variables to the `/opt/bpe/docker-compose.yml` file of your BPE.
+The **Dashboard Report** process has to be configured using the following mandatory environment variables. Add this environment variables to the `/opt/bpe/docker-compose.yml` file of your BPE.
 
 ## DIC Mandatory Dashboard Report
 
@@ -7,7 +7,7 @@ The report process can be configured using the following mandatory environment v
 - **Required:** Yes
 - **Processes:** medizininformatik-initiativede_reportSend
 - **Description:** Target-Identifier where to send report
-- **Example:** `ukbonn.de`
+- **Fixed value:** `ukbonn.de`
 
 ### DE_NETZWERK_UNIVERSITAETSMEDIZIN_DASHBOARD_REPORT_DDP_APPROVAL
 - **Property:** de.netzwerk.universitaetsmedizin.dashboard.report.ddp.approval
@@ -49,4 +49,4 @@ The report process can be configured using the following mandatory environment v
 - **Required:** Yes
 - **Processes:** medizininformatik-initiativede_reportSend
 - **Description:** NUM-Dashboard-Rest-Endpoint
-- **Example:** `https://numdashboard.ukbonn.de`
+- **Fixed Value:** `https://numdashboard.ukbonn.de`
