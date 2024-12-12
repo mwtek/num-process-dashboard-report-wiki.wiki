@@ -1,6 +1,6 @@
 The **Dashboard Report** is a DSF plugin process which can be used by data integration centers (DIC) to automatically generate aggregated data in a self-defined regular time sequence using the [Dashboard Data Processor](https://github.com/mwtek/dashboarddataprocessor) (DDP) installed at the site. The process packages each generated data file (JSON) and transfers it via the data sharing framework (DSF) to the connected health research platform (HRP), which in turn hands over the data to the central [NUM Dashboard](https://numdashboard.ukbonn.de). 
 
-The infrastructure and communication messages on which the process is based can be seen in the following figure. The organizations use the [Data Sharing Framework (DSF)](https://dsf.dev) for deployment and execution of the process.
+The infrastructure and communication messages on which the process is based can be seen in the following figure. The plugin use the [Data Sharing Framework (DSF)](https://dsf.dev) for deployment and execution of the processes.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/dashboardreport-v1.0.x.x-dark.svg">
